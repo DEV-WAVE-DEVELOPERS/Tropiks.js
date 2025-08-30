@@ -1,0 +1,32 @@
+.container {
+  background-image: url("/Images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 150px 30px;
+  border-radius: 10px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.buttonContainer {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.button {
+  padding: 15px 25px;
+  border-radius: 30px;
+  background-color: #ff6b00;
+  color: white;
+  font-size: 18px;
+  border: none;
+}

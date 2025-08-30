@@ -1,0 +1,105 @@
+.container {
+  padding: 10px 10px 50px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  background-color: #fff5eb;
+}
+
+.banner {
+  width: 100%;
+}
+
+.popularCategory {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+}
+
+.menucard {
+  width: 160px;
+  box-shadow: 0 2px 7px 1px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 0;
+  background-color: white;
+}
+
+.menuCategory {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.dishBox {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  justify-content: center;
+  border: 1px solid black;
+}
+
+.secondBanner {
+  display: flex;
+  flex-direction: row;
+  border: 3px solid #ff6b00;
+  border-radius: 20px;
+  height: 500px;
+  margin: 40px;
+  background-color: white;
+}
+
+.secondBannerImage {
+  width: 43%;
+  border-radius: 20px 0 0 20px;
+}
+
+.secondBannerDescription {
+  width: 57%;
+  padding: 0 250px 0 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.ratingBox {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.ratings {
+  display: flex;
+  flex-direction: row;
+}
+
+.button {
+  background-color: #ff6b00;
+  color: white;
+  border: none;
+  padding: 10px 100px;
+  border-radius: 20px;
+}
+
+.secondBannerTitle {
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.secondBannerSubtitle {
+  font-weight: bold;
+  font-size: 20px;
+  color: #ff6b00;
+}
+
+.ratingList {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+}

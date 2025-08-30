@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Register - Expense Tracker{% endblock %}
+{% block content %}
+<div class="min-h-screen bg-gray-800 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
+    <div class="max-w-xl mx-auto">
+        <div class="text-center">
+            <h1 class="text-5xl font-bold text-white">Register</h1>
+            <p class="mt-4 text-lg text-gray-300">Create your Tropiks account</p>
+        </div>
+        <form method="POST" class="mt-12 bg-gray-700 shadow-lg rounded-lg p-12">
+            {{ form.hidden_tag() }}
+            <div class="mb-8">
+                <label for="{{ form.full_name.id }}" class="block text-lg font-medium text-gray-200 mb-2">{{ form.full_name.label }}</label>
+                {{ form.full_name(class="block w-full bg-gray-600 border-gray-500 text-white text-lg placeholder-gray-400 rounded-md shadow-sm focus:border-lime-400 focus:ring-lime-400 py-4 px-4") }}
+                {% for error in form.full_name.errors %}
+                    <span class="text-red-400 text-base mt-1 block">{{ error }}</span>
+                {% endfor %}
+            </div>
+            <div class="mb-8">
+                <label for="{{ form.email.id }}" class="block text-lg font-medium text-gray-200 mb-2">{{ form.email.label }}</label>
+                {{ form.email(class="block w-full bg-gray-600 border-gray-500 text-white text-lg placeholder-gray-400 rounded-md shadow-sm focus:border-lime-400 focus:ring-lime-400 py-4 px-4") }}
+                {% for error in form.email.errors %}
+                    <span class="text-red-400 text-base mt-1 block">{{ error }}</span>
+                {% endfor %}
+            </div>
+            <div class="mb-8">
+                <label for="{{ form.phone_number.id }}" class="block text-lg font-medium text-gray-200 mb-2">{{ form.phone_number.label }}</label>
+                {{ form.phone_number(class="block w-full bg-gray-600 border-gray-500 text-white text-lg placeholder-gray-400 rounded-md shadow-sm focus:border-lime-400 focus:ring-lime-400 py-4 px-4") }}
+                {% for error in form.phone_number.errors %}
+                    <span class="text-red-400 text-base mt-1 block">{{ error }}</span>
+                {% endfor %}
+            </div>
+            <div class="mb-8">
+                <label for="{{ form.password.id }}" class="block text-lg font-medium text-gray-200 mb-2">{{ form.password.label }}</label>
+                {{ form.password(class="block w-full bg-gray-600 border-gray-500 text-white text-lg placeholder-gray-400 rounded-md shadow-sm focus:border-lime-400 focus:ring-lime-400 py-4 px-4") }}
+                {% for error in form.password.errors %}
+                    <span class="text-red-400 text-base mt-1 block">{{ error }}</span>
+                {% endfor %}
+            </div>
+            <div class="mb-8">
+                <label for="{{ form.confirm_password.id }}" class="block text-lg font-medium text-gray-200 mb-2">{{ form.confirm_password.label }}</label>
+                {{ form.confirm_password(class="block w-full bg-gray-600 border-gray-500 text-white text-lg placeholder-gray-400 rounded-md shadow-sm focus:border-lime-400 focus:ring-lime-400 py-4 px-4") }}
+                {% for error in form.confirm_password.errors %}
+                    <span class="text-red-400 text-base mt-1 block">{{ error }}</span>
+                {% endfor %}
+            </div>
+            <div class="mb-8">
+                <div class="flex items-start">
+                    {{ form.receive_offers(class="h-5 w-5 text-lime-400 bg-gray-600 border-gray-500 rounded focus:ring-orange-500 focus:ring-2 mr-3 mt-1") }}
+                    <div class="ml-2">
+                        <label for="{{ form.receive_offers.id }}" class="text-lg font-medium text-gray-200 cursor-pointer">{{ form.receive_offers.label }}</label>
+                        <p class="text-sm text-gray-400 mt-1">Get notified about special deals and updates</p>
+                    </div>
+                </div>
+                {% for error in form.receive_offers.errors %}
+                    <span class="text-red-400 text-base mt-1 block">{{ error }}</span>
+                {% endfor %}
+            </div>
+            {{ form.submit(class="w-full bg-orange-500 text-gray-900 py-4 px-6 rounded-md text-lg font-semibold hover:bg-orange-600 transition duration-200") }}
+        </form>
+        <p class="mt-8 text-center text-base text-gray-300">
+            Already have an account? <a href="{{ url_for('auth.login') }}" class="text-orange-500 hover:text-orange-400 font-medium text-lg">Log In</a>
+        </p>
+    </div>
+</div>
+{% endblock %}

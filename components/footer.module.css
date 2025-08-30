@@ -1,0 +1,103 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  max-width: 100%;
+  align-items: center;
+}
+
+.newsletter {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #fc8a06;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.quickLinks {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 40px;
+  background-color: #ff6b00;
+  justify-content: center;
+  color: white;
+  padding: 50px 0;
+}
+
+.linkBoxes {
+  width: 15%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contactLink {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: flex-end;
+}
+
+.linkHeading {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.trademark {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: white;
+  background-color: #ff6b00;
+  align-items: center;
+}
+
+.hr {
+  all: unset;
+  width: 80%;
+  background-color: black;
+  height: 1px;
+}
+
+.linkWrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 30px;
+  gap: 10px;
+  background-color: #ff6b00;
+}
+
+.input {
+  padding: 13px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: none;
+  width: 500px;
+}
+
+.button {
+  padding: 13px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+.subscribeBox {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.newsletterContainer {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px 0;
+}
